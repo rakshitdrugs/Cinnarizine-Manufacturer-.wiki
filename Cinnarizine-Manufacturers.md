@@ -1,7 +1,9 @@
 **Cinnarizine Products:**
 
 **[Rakshit Drugs](http://rakshitdrugspvtltd.com/)** is one of the leading cinnarizine maufacturer in India,hyderabad. We are dedicated to work towards a healthier and happier world. we are an api and manufacturing pharmaceutical company, producing a wide range of quality, affordable medicinal drug products to the customer. we offer the best quality and also with good  packing at the lowest prices Cinnarizine is antihistamine drug.This drug is prescribed mostly for nausea and vomiting which used to control nausea due to motion sickness.This medicine is also used to treat cerebral apoplexy. Cinnarizine is also called as a **nootropic** drug beacause of calcium channel blockage that happens mostly in brain.
-![Cinnarazine](https://www.flickr.com/photos/147476134@N07/32762744915/in/dateposted-public/)
+
+![](http://i.imgur.com/b9R9u6d.jpg)
+
 
 **Cinnarizine Manufacturer:**
 
