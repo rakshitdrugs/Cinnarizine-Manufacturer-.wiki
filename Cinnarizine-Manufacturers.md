@@ -4,7 +4,7 @@
 ![Cinnarazine](https://www.flickr.com/photos/147476134@N07/32762744915/in/dateposted-public/)
 
 **Cinnarizine Manufacturer:**
-## Rakshit drugs manufacture and supplies ## pharmaceutical drugs for use as medications.It has the experience of about 15 years.We are located in Hyderabad,Vishakapatnam.we are  largest producer of **sildeanfil citrate**.we also produce the brand such as [Dapoxetine hcl](http://rakshitdrugspvtltd.com/api/),Flibanserin,Famotidine, Valganciclovir, [Azathioprine ](http://rakshitdrugspvtltd.com/product-pips/) and much more.
+** Rakshit drugs manufacture and supplies **pharmaceutical drugs for use as medications.It has the experience of about 15 years.We are located in Hyderabad,Vishakapatnam.we are  largest producer of **sildeanfil citrate**.we also produce the brand such as [Dapoxetine hcl](http://rakshitdrugspvtltd.com/api/),Flibanserin,Famotidine, Valganciclovir, [Azathioprine ](http://rakshitdrugspvtltd.com/product-pips/) and much more.
 
 **Brand Name Of Cinnarizine** : cinirone,dizikind,neurozine,vergo
 
