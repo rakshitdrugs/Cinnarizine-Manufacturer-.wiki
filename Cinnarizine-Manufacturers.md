@@ -11,7 +11,7 @@
 
 **Structure Of Cinnarizine:**
 
-1.**IUPAC Name**:1-(diphenylmethyl)-4-(3-phenylprop-2-en-1-yl)piperazine
+1.**IUPAC Name**:1-(diphenylmethyl)-4-(3-phenylprop-2-en-1-yl)piperazine<br>
 2.**Chemical Formula**:C26H28N2
 3.**CAS Number**:298-57-7
 4.**Average Weight**:368.5139
