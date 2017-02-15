@@ -12,25 +12,25 @@
 **Structure Of Cinnarizine:**
 
 1.**IUPAC Name**:1-(diphenylmethyl)-4-(3-phenylprop-2-en-1-yl)piperazine<br>
-2.**Chemical Formula**:C26H28N2
-3.**CAS Number**:298-57-7
-4.**Average Weight**:368.5139
+2.**Chemical Formula**:C26H28N2<br>
+3.**CAS Number**:298-57-7<br>
+4.**Average Weight**:368.5139<br>
 
 **Precautions Of Cinnarizine:**
 While taking these medicine follow some of the precaution which are listed below:
-•Dont Drive after taking medicine
-•Avoid during pregnancy and breast feeding while with low blood pressure.
-•Epilepsy
-•In patients with prostate problems
+•Dont Drive after taking medicine<br>
+•Avoid during pregnancy and breast feeding while with low blood pressure.<br>
+•Epilepsy<br>
+•In patients with prostate problems<br>
 **Side Effects Of Cinnarizine:**
 Call Doctor if you are getting these side effects while you are under cinnarizine treatment
-•Nausea
-•Diarrhea
-•Dyspepsia
-•Loss of appetite
-•Headache
-•Dizziness
-•Depression
+•Nausea<br>
+•Diarrhea<br>
+•Dyspepsia<br>
+•Loss of appetite<br>
+•Headache<br>
+•Dizziness<br>
+•Depression<br>
 
 
 
