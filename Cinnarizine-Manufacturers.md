@@ -16,13 +16,13 @@
 3.**CAS Number**:298-57-7<br>
 4.**Average Weight**:368.5139<br>
 
-**Precautions Of Cinnarizine:**
+**Precautions Of Cinnarizine:**<br>
 While taking these medicine follow some of the precaution which are listed below:
 •Dont Drive after taking medicine<br>
 •Avoid during pregnancy and breast feeding while with low blood pressure.<br>
 •Epilepsy<br>
 •In patients with prostate problems<br>
-**Side Effects Of Cinnarizine:**
+**Side Effects Of Cinnarizine:**<br>
 Call Doctor if you are getting these side effects while you are under cinnarizine treatment
 •Nausea<br>
 •Diarrhea<br>
